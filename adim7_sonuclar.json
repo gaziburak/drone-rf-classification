@@ -1,0 +1,139 @@
+{
+  "segment_bazli_10_sinif": {
+    "RF": {
+      "accuracy": 0.7578541062801932,
+      "accuracy_std": 0.01453659661458447,
+      "macro_f1": 0.737190418845445,
+      "egitim_suresi_sn_kat_ort": 35.467948818206786,
+      "tahmin_suresi_ms_pencere_basi": 0.028662429507083306
+    },
+    "SVM": {
+      "accuracy": 0.7081468599033817,
+      "accuracy_std": 0.012062297393676659,
+      "macro_f1": 0.6868428362315153,
+      "egitim_suresi_sn_kat_ort": 12.41397066116333,
+      "tahmin_suresi_ms_pencere_basi": 0.8679344370501682
+    },
+    "k-NN": {
+      "accuracy": 0.690256038647343,
+      "accuracy_std": 0.015136063019932852,
+      "macro_f1": 0.6645580871604213,
+      "egitim_suresi_sn_kat_ort": 2.8401196002960205,
+      "tahmin_suresi_ms_pencere_basi": 0.08817743099733596
+    },
+    "MLP": {
+      "accuracy": 0.7765091787439614,
+      "accuracy_std": 0.014566215618608061,
+      "macro_f1": 0.7560063353167443,
+      "egitim_suresi_sn_kat_ort": 90.19578409194946,
+      "tahmin_suresi_ms_pencere_basi": 0.022873825963898378
+    }
+  },
+  "rf_tum_gorevler": {
+    "Uçuş modu (10 sınıf)": {
+      "accuracy": 0.7578541062801932,
+      "accuracy_std": 0.01453659661458447,
+      "macro_f1": 0.737190418845445,
+      "egitim_suresi_sn_kat_ort": 35.467948818206786,
+      "tahmin_suresi_ms_pencere_basi": 0.028662429507083306
+    },
+    "Drone var mı (2 sınıf)": {
+      "accuracy": 0.9974734299516907,
+      "accuracy_std": 0.004192602191578579,
+      "macro_f1": 0.9955332482480703,
+      "egitim_suresi_sn_kat_ort": 21.587779998779297,
+      "tahmin_suresi_ms_pencere_basi": 0.014749634108354342
+    },
+    "Drone modeli (4 sınıf)": {
+      "accuracy": 0.8575806763285024,
+      "accuracy_std": 0.014157832277605649,
+      "macro_f1": 0.8742425881878717,
+      "egitim_suresi_sn_kat_ort": 35.82032270431519,
+      "tahmin_suresi_ms_pencere_basi": 0.01933558921982013
+    }
+  },
+  "sizinti_deneyi_10_sinif": {
+    "RF": {
+      "rastgele_bolme": {
+        "accuracy": 0.7754185022026431,
+        "accuracy_std": 0.003821696985779077,
+        "macro_f1": 0.7569716606478053,
+        "egitim_suresi_sn_kat_ort": 35.44535317420959,
+        "tahmin_suresi_ms_pencere_basi": 0.023187047059315416
+      },
+      "segment_bazli": {
+        "accuracy": 0.7578541062801932,
+        "accuracy_std": 0.01453659661458447,
+        "macro_f1": 0.737190418845445,
+        "egitim_suresi_sn_kat_ort": 35.467948818206786,
+        "tahmin_suresi_ms_pencere_basi": 0.028662429507083306
+      }
+    },
+    "k-NN": {
+      "rastgele_bolme": {
+        "accuracy": 0.7218502202643172,
+        "accuracy_std": 0.005773110525432009,
+        "macro_f1": 0.6998052734593081,
+        "egitim_suresi_sn_kat_ort": 3.0671425342559813,
+        "tahmin_suresi_ms_pencere_basi": 0.10426212512449021
+      },
+      "segment_bazli": {
+        "accuracy": 0.690256038647343,
+        "accuracy_std": 0.015136063019932852,
+        "macro_f1": 0.6645580871604213,
+        "egitim_suresi_sn_kat_ort": 2.8401196002960205,
+        "tahmin_suresi_ms_pencere_basi": 0.08817743099733596
+      }
+    }
+  },
+  "sinif_bazli_f1": {
+    "RF": {
+      "Yok": 0.9933774834437086,
+      "Bb-bağlı": 0.85558701807885,
+      "Bb-asılı": 0.6559057135536767,
+      "Bb-uçuş": 0.6042507398439602,
+      "Bb-video": 0.5789167152009319,
+      "AR-bağlı": 0.6430953969312875,
+      "AR-asılı": 0.5581588223097657,
+      "AR-uçuş": 0.674441986728333,
+      "AR-video": 0.9602463605823068,
+      "Phantom": 0.8618843683083511
+    },
+    "SVM": {
+      "Yok": 0.9982901807523205,
+      "Bb-bağlı": 0.8853790613718412,
+      "Bb-asılı": 0.5722729715206878,
+      "Bb-uçuş": 0.539546290619252,
+      "Bb-video": 0.5671077504725898,
+      "AR-bağlı": 0.4394366197183099,
+      "AR-asılı": 0.49239806496199034,
+      "AR-uçuş": 0.5596184419713831,
+      "AR-video": 0.9679795976197223,
+      "Phantom": 0.859588125167157
+    },
+    "k-NN": {
+      "Yok": 0.9912621359223301,
+      "Bb-bağlı": 0.7697966248377326,
+      "Bb-asılı": 0.5030826140567201,
+      "Bb-uçuş": 0.45104895104895104,
+      "Bb-video": 0.586890243902439,
+      "AR-bağlı": 0.5303784860557769,
+      "AR-asılı": 0.5153048927452398,
+      "AR-uçuş": 0.5536183424886554,
+      "AR-video": 0.906789413118527,
+      "Phantom": 0.8483606557377049
+    },
+    "MLP": {
+      "Yok": 0.9960822722820764,
+      "Bb-bağlı": 0.8857873924168411,
+      "Bb-asılı": 0.6642335766423357,
+      "Bb-uçuş": 0.5943852855759922,
+      "Bb-video": 0.6710457172884918,
+      "AR-bağlı": 0.6016554578375582,
+      "AR-asılı": 0.6565197637437529,
+      "AR-uçuş": 0.688252023627215,
+      "AR-video": 0.9766536964980544,
+      "Phantom": 0.8418782942022042
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Python / IDE
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+# Raw DroneRF data (download it from Mendeley, see README)
+data/
+*.rar
+*.csv
+
+# Generated feature files (too large for GitHub, rebuilt by adim3_oznitelik.py)
+ozellikler/
+*.npz
+# ...but keep the small saved predictions used by adim8_grafikler.py
+!adim8_tahminler_*.npz
