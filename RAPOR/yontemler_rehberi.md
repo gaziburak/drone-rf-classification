@@ -1,6 +1,6 @@
 # DroneRF Projesi – Yöntemler Rehberi
 
-Bu rehber projede kullandığımız her yöntemi anlatıyor: ne yaptığını, nasıl çalıştığını, parametrelerinin ne işe yaradığını, neden seçildiğini ve bu projede nasıl davrandığını. Sayılar yalnızca projede gerçekten çalıştırılan koddan alındı. Adım adım ilerleyiş `surec_gunlugu.md` dosyasında.
+Bu rehber projede kullandığımız her yöntemi anlatıyor: ne yaptığını, nasıl çalıştığını, parametrelerinin ne işe yaradığını, neden seçildiğini ve bu projede nasıl davrandığını. Sayılar yalnızca projede gerçekten çalıştırılan koddan alındı. Sonuçların özeti ve karşılaştırması [`genel_rapor.md`](genel_rapor.md) dosyasında.
 
 ---
 

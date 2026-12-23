@@ -1,9 +1,9 @@
 # DroneRF – RF Sinyallerinden Drone Tespiti ve Sınıflandırma
 ## Genel Proje Raporu
 
-**Hazırlayan:** Burak – Kocaeli Üniversitesi, Elektronik ve Haberleşme Mühendisliği
+**Hazırlayan:** Gazi Burak Deveci – Kocaeli Üniversitesi, Elektronik ve Haberleşme Mühendisliği
 **Tarih:** 2026-12-04
-**Kod ve çıktılar:** `C:\Users\gbura\PycharmProjects\DroneRF` (adim1–adim7 dosyaları). Adım adım süreç: `RAPOR\surec_gunlugu.md`. Yöntemlerin ayrıntılı anlatımı: `RAPOR\yontemler_rehberi.md`.
+**Kod ve çıktılar:** bu repodaki `adim1`–`adim8` dosyaları ([github.com/gaziburak/drone-rf-classification](https://github.com/gaziburak/drone-rf-classification)). Yöntemlerin ayrıntılı anlatımı: [`yontemler_rehberi.md`](yontemler_rehberi.md).
 
 > Bu raporda ağırlık sonuçlardan çok **yöntemlerdedir**: her adımda ne yapıldığı, neden yapıldığı ve kullanılan tekniğin nasıl çalıştığı anlatılır. Sayılar bu açıklamaları destekleyen kanıt olarak verilir. Tablodaki bütün sayılar projede gerçekten çalıştırılan koddan (`adim4`–`adim7`) alınmıştır.
 

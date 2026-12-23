@@ -180,7 +180,7 @@ Tested with Python 3.13; package versions are in `requirements.txt`.
 ├── adim8_tahminler_*.npz   # saved out-of-fold predictions (small)
 ├── figures/                # figures used in this README
 ├── adim*.png               # original step-by-step figures (Turkish labels)
-└── RAPOR/                  # full project report and process log (Turkish)
+└── RAPOR/                  # project report and methods guide (Turkish)
 ```
 
 ## Reference

@@ -15,3 +15,7 @@ ozellikler/
 *.npz
 # ...but keep the small saved predictions used by adim8_grafikler.py
 !adim8_tahminler_*.npz
+
+# Internal working notes (kept locally, not published)
+RAPOR/surec_gunlugu.md
+RAPOR/parcalar/
